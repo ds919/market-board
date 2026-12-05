@@ -11664,7 +11664,7 @@
     }
   },
   "macro_structure": {
-    "updated_at": "2026-12-04T21:36:43Z",
+    "updated_at": "2026-12-05T01:18:16Z",
     "system_health": {
       "data_status": "ok",
       "last_close": "2026-12-04"
@@ -38454,8 +38454,8 @@
       },
       {
         "ticker": "BTC-USD",
-        "spread_1m": -24.416,
-        "spread_3m": -37.562
+        "spread_1m": -25.712,
+        "spread_3m": -42.151
       }
     ]
   },
@@ -40564,6 +40564,11 @@
       "date": "2027-02-10"
     },
     {
+      "tk": "HST",
+      "theme": "\u2014",
+      "date": "2027-02-10"
+    },
+    {
       "tk": "HUBS",
       "theme": "Software Infrastructure",
       "date": "2027-02-10"
@@ -40935,11 +40940,6 @@
     },
     {
       "tk": "GRMN",
-      "theme": "\u2014",
-      "date": "2027-02-17"
-    },
-    {
-      "tk": "HST",
       "theme": "\u2014",
       "date": "2027-02-17"
     },
