@@ -2737,7 +2737,7 @@
       "d63": -14.32,
       "dist50": -5.4,
       "atr": -2.1,
-      "rvol": 0.22,
+      "rvol": 1.25,
       "a50": false,
       "a200": false,
       "nh20": false,
@@ -10283,7 +10283,7 @@
       "d63": -17.29,
       "dist50": -10.1,
       "atr": -3.8,
-      "rvol": 0.2,
+      "rvol": 0.87,
       "a50": false,
       "a200": false,
       "nh20": false,
@@ -11663,7 +11663,7 @@
     }
   },
   "macro_structure": {
-    "updated_at": "2026-12-10T04:29:46Z",
+    "updated_at": "2026-12-10T07:53:26Z",
     "system_health": {
       "data_status": "ok",
       "last_close": "2026-12-09"
@@ -38561,9 +38561,9 @@
       },
       {
         "pair": "BTC-USD/GLD",
-        "value": 133.959,
-        "ema5": 142.08,
-        "ema21": 170.093,
+        "value": 142.951,
+        "ema5": 145.077,
+        "ema21": 170.91,
         "direction": "down",
         "score": -1,
         "age_days": 26,
@@ -38727,8 +38727,8 @@
       },
       {
         "ticker": "BTC-USD",
-        "spread_1m": -17.344,
-        "spread_3m": -36.041
+        "spread_1m": -17.963,
+        "spread_3m": -36.511
       }
     ]
   },
