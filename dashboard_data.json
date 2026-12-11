@@ -9183,9 +9183,9 @@
       "close": 15.27,
       "d1": 0.0,
       "d5": 0.0,
-      "d21": -4.26,
-      "d63": -6.49,
-      "dist50": -2.0,
+      "d21": -3.84,
+      "d63": -5.8,
+      "dist50": -1.9,
       "atr": -0.8,
       "rvol": 0.0,
       "a50": false,
@@ -11659,7 +11659,7 @@
     }
   },
   "macro_structure": {
-    "updated_at": "2026-12-11T06:47:47Z",
+    "updated_at": "2026-12-11T09:25:45Z",
     "system_health": {
       "data_status": "ok",
       "last_close": "2026-12-10"
@@ -11710,7 +11710,7 @@
       "min_dwell_off": 10,
       "prev_run_days": 8,
       "agrees": true,
-      "confirmed_status": "Moderate Risk-Off"
+      "confirmed_status": "Full Risk-Off"
     },
     "absolute_trend": {
       "spy_vs_200sma_pct": -4.2,
@@ -29713,7 +29713,7 @@
       },
       {
         "d": "2026-12-10",
-        "pct200": 38.9
+        "pct200": 39.0
       }
     ],
     "theme_history": {
@@ -38651,9 +38651,9 @@
       },
       {
         "pair": "BTC-USD/GLD",
-        "value": 143.386,
-        "ema5": 144.513,
-        "ema21": 168.408,
+        "value": 138.631,
+        "ema5": 142.928,
+        "ema21": 167.975,
         "direction": "down",
         "score": -1,
         "age_days": 27,
@@ -38691,7 +38691,7 @@
     ],
     "volatility": {
       "vix9d": 28.34,
-      "vix_close": 26.23,
+      "vix_close": 27.57,
       "vix3m_close": 25.83,
       "vix6m": 25.84,
       "vvix": 115.52,
@@ -38817,8 +38817,8 @@
       },
       {
         "ticker": "BTC-USD",
-        "spread_1m": -14.101,
-        "spread_3m": -35.497
+        "spread_1m": -14.55,
+        "spread_3m": -35.817
       }
     ]
   },
