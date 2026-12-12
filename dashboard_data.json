@@ -11663,7 +11663,7 @@
     }
   },
   "macro_structure": {
-    "updated_at": "2026-12-12T06:44:32Z",
+    "updated_at": "2026-12-12T09:54:14Z",
     "system_health": {
       "data_status": "ok",
       "last_close": "2026-12-11"
@@ -38745,9 +38745,9 @@
       },
       {
         "pair": "BTC-USD/GLD",
-        "value": 136.753,
-        "ema5": 140.87,
-        "ema21": 165.137,
+        "value": 137.711,
+        "ema5": 141.189,
+        "ema21": 165.224,
         "direction": "down",
         "score": -1,
         "age_days": 28,
@@ -38911,8 +38911,8 @@
       },
       {
         "ticker": "BTC-USD",
-        "spread_1m": -13.766,
-        "spread_3m": -35.623
+        "spread_1m": -13.608,
+        "spread_3m": -35.509
       }
     ]
   },
