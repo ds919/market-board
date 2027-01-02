@@ -11664,7 +11664,7 @@
     }
   },
   "macro_structure": {
-    "updated_at": "2027-01-01T21:00:02Z",
+    "updated_at": "2027-01-02T00:03:23Z",
     "system_health": {
       "data_status": "ok",
       "last_close": "2026-12-31"
@@ -40013,8 +40013,8 @@
       },
       {
         "ticker": "BTC-USD",
-        "spread_1m": 6.055,
-        "spread_3m": -31.502
+        "spread_1m": 1.331,
+        "spread_3m": -33.698
       }
     ]
   },
